@@ -1,10 +1,10 @@
 <div align="center">
 
-# Thomas
+# Thomas Sirchi
 
-### Computational Biologist · Cancer Genomics · Single-Cell & Multi-Omics
+### Computational Biologist · PhD Researcher · Scientific Software Developer
 
-**Decoding tumour heterogeneity, cellular plasticity and treatment response through computational biology.**
+**Understanding cancer through single-cell biology, systemic immunity and computational modelling.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-thokas99.github.io-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://thokas99.github.io/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--7573--8766-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-7573-8766)
@@ -16,83 +16,132 @@
 
 ## About me
 
-I am a **computational biologist working in cancer genomics**, with a focus on using high-dimensional molecular data to understand how tumour cells **evolve, change state, interact with their microenvironment, and respond to treatment**.
+I am a computational biologist and PhD researcher at the
+**Cancer Ecosystems and Metastasis Lab (CEMLab)**,
+Institut Jules Bordet and Université libre de Bruxelles (ULB).
 
-My work combines **transcriptomics, single-cell biology, multi-omics integration, statistics and machine learning**, with an emphasis on producing **reproducible analyses and biologically interpretable results**.
+My research focuses on how cancer reshapes the systemic
+immune landscape, with particular interest in haematopoietic
+stem and progenitor cells, cellular plasticity, metastasis
+and response to immunotherapy.
 
-> **Current focus:** single-cell, spatial and multi-omics approaches to tumour heterogeneity, cellular plasticity and cancer progression.
+Alongside my research, I develop and contribute to open-source
+scientific software, focusing on scalable computational methods,
+statistical modelling and high-performance single-cell analysis.
 
-## Research
+## Research interests
 
-|     | Area                        | Focus                                                                   |
-| --- | --------------------------- | ----------------------------------------------------------------------- |
-| 🧬  | **Single-cell biology**     | scRNA-seq, cell states, tumour heterogeneity and plasticity             |
-| 🗺️ | **Spatial biology**         | spatial transcriptomics and tissue-level organisation                   |
-| 📊  | **Transcriptomics**         | bulk RNA-seq, miRNA-seq, differential expression and pathway analysis   |
-| 🔗  | **Multi-omics**             | integration of transcriptomic, genomic and epigenomic data              |
-| 🧫  | **Tumour biology**          | malignant state transitions, genomic instability and treatment response |
-| 🛡️ | **Tumour microenvironment** | immune phenotyping and computational deconvolution                      |
-| 🧠  | **Computational modelling** | statistical modelling, machine learning and biomarker discovery         |
+| Area | Focus |
+| --- | --- |
+| Systemic immunity | Cancer-associated haematopoiesis and immune reprogramming |
+| Single-cell biology | Cellular heterogeneity, plasticity and state dynamics |
+| Cancer biology | Melanoma, metastasis and immunotherapy response |
+| Spatial & multi-omics | Molecular integration and tissue organisation |
+| Computational modelling | Differential analysis, trajectories and regulatory networks |
+| Scientific computing | Scalable algorithms and high-performance bioinformatics |
+
+---
+
+## Scientific software
+
+### Independent projects
+
+#### [scindere](https://github.com/Thokas99/scindere)
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+
+A Rust-based command-line tool for efficient quantification
+of spliced and unspliced transcripts from single-cell RNA-seq
+data, supporting BD Rhapsody and 10x Genomics workflows.
+
+Designed with performance, memory efficiency and downstream
+RNA velocity applications in mind.
+
+#### [veryMADpy](https://github.com/Thokas99/veryMADpy)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+Robust median absolute deviation (MAD)-based quality control
+for single-cell transcriptomics, with reproducible outlier
+detection and diagnostic visualisation.
+
+### Open-source contributions
+
+I contribute to the [Bixverse](https://github.com/bixverse)
+ecosystem, which develops high-performance bioinformatics
+methods in Rust with Python and R interfaces.
+
+#### [scbix](https://github.com/bixverse/scbix)
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+High-performance single-cell analysis in Python,
+powered by Rust.
+
+My contributions focus on computational methods, nearest-neighbour
+search, GPU acceleration, benchmarking and interoperability
+with the scverse ecosystem.
+
+#### [edge-rs](https://github.com/bixverse/edge-rs)
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Statistics](https://img.shields.io/badge/Statistical_Modelling-495469?style=flat-square)
+
+High-performance statistical methods for differential
+analysis of sequencing data.
+
+My contributions focus on single-cell statistical workflows,
+AnnData interoperability and pseudobulk differential
+expression analysis.
+
+---
 
 ## Computational toolkit
 
-**Languages & workflows**
+**Programming languages**
 
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square\&logo=r\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Nextflow](https://img.shields.io/badge/Nextflow-23B064?style=flat-square\&logo=nextflow\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-**Data analysis**
+**Scientific computing**
 
-`scRNA-seq` · `Spatial transcriptomics` · `Bulk RNA-seq` · `miRNA-seq` · `Multi-omics` · `Differential expression` · `Pathway analysis` · `Immune deconvolution`
+![scverse](https://img.shields.io/badge/scverse-5C4EE5?style=flat-square)
+![Bioconductor](https://img.shields.io/badge/Bioconductor-87B13F?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
-**Approach**
+**Infrastructure & reproducibility**
 
-`Reproducible workflows` · `Statistical modelling` · `Machine learning` · `Data visualisation` · `Biological interpretation`
-
----
-
-## Selected projects
-
-### 🧬 [veryMAD](https://github.com/Thokas99/veryMAD)
-
-Robust **MAD-based quality control** for high-dimensional biological datasets, designed for reproducible outlier detection and diagnostic visualisation.
-
-### 🐍 [veryMADpy](https://github.com/Thokas99/veryMADpy)
-
-Python implementation of the veryMAD workflow with support for modern single-cell analysis ecosystems.
-
-### 🧪 [ComBat-refQL](https://github.com/Thokas99/combatrefql)
-
-Tools for **reference-based batch correction** of sequencing count data with diagnostics and confidence-aware outputs.
-
-### ⚙️ [simple-nextflow-salmon](https://github.com/Thokas99/simple-nextflow-salmon)
-
-A lightweight **Nextflow RNA-seq quantification workflow** built around Salmon, QC and reproducible preprocessing.
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nextflow](https://img.shields.io/badge/Nextflow-23B064?style=flat-square&logo=nextflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![HPC](https://img.shields.io/badge/HPC-SLURM-495469?style=flat-square)
 
 ---
 
-## What I care about
+## Research philosophy
 
-```text
-Biological question
-      ↓
-Reproducible computation
-      ↓
-Statistical evidence
-      ↓
-Interpretable biology
-```
+I am interested in developing computational methods that are
+not only statistically rigorous and computationally efficient,
+but also capable of addressing meaningful biological questions.
 
-I am particularly interested in computational approaches that connect **molecular measurements with tumour cell state, evolutionary dynamics and phenotype**, rather than treating high-dimensional data as an endpoint by itself.
+My work sits at the intersection of molecular oncology,
+quantitative biology and scientific software engineering,
+with an emphasis on reproducibility, scalability and
+biological interpretation.
 
 ---
 
 <div align="center">
 
-### Explore my work
+**Computational Biology · Open Science · Scientific Software**
 
-[**Portfolio**](https://thokas99.github.io/) · [**Repositories**](https://github.com/Thokas99?tab=repositories)
+[Portfolio](https://thokas99.github.io/) ·
+[CEMLab](https://cemlab-ulb-ijb.github.io/) ·
+[ORCID](https://orcid.org/0009-0002-7573-8766) ·
+[Repositories](https://github.com/Thokas99?tab=repositories)
 
 </div>
-
